@@ -1,0 +1,10 @@
+# Ralph Progress Log
+
+Started: 2026-02-06
+Feature: Migraine Timer Web App
+
+## Codebase Patterns
+
+(Patterns discovered during this feature build)
+
+---
